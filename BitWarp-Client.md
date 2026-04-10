@@ -2,6 +2,7 @@
 [WIP]
 
 ---
+
 ## Get Started
 ### Installation
 [WIP]
@@ -10,6 +11,11 @@
 [WIP]
 
 ### Advanced Examples
+[WIP]
+
+---
+
+## Best practices
 [WIP]
 
 ---
