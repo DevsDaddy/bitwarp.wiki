@@ -15,3 +15,8 @@
 
 ## Optimization
 [WIP]
+
+---
+
+## Best practices
+[WIP]
