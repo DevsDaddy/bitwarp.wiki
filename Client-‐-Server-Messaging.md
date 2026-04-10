@@ -1,0 +1,37 @@
+## Conception
+[WIP]
+
+---
+
+## Packet Types
+[WIP]
+
+---
+
+## Reactivity
+[WIP]
+
+---
+
+## Handshake
+[WIP]
+
+---
+
+## Commands
+[WIP]
+
+---
+
+## Events
+[WIP]
+
+---
+
+## Net Objects
+[WIP]
+
+---
+
+## Other Packets
+[WIP]
