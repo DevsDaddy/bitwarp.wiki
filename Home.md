@@ -23,12 +23,12 @@ In this section, you can find a complete description of the **[BitWarp networkin
 - [API Reference](https://github.com/DevsDaddy/bitwarp/wiki/API-Reference);
 
 ### Extended Documentation
--[Client-Server Messaging](https://github.com/DevsDaddy/bitwarp/wiki/Client-%E2%80%90-Server-Messaging);
--[Transport](https://github.com/DevsDaddy/bitwarp/wiki/Transport);
--[Encryption](https://github.com/DevsDaddy/bitwarp/wiki/Encryption);
--[Compression](https://github.com/DevsDaddy/bitwarp/wiki/Compression);
--[Debugging](https://github.com/DevsDaddy/bitwarp/wiki/Debugging);
--[Utils and Helpers](https://github.com/DevsDaddy/bitwarp/wiki/Utils-and-Helpers)
+- [Client-Server Messaging](https://github.com/DevsDaddy/bitwarp/wiki/Client-%E2%80%90-Server-Messaging);
+- [Transport](https://github.com/DevsDaddy/bitwarp/wiki/Transport);
+- [Encryption](https://github.com/DevsDaddy/bitwarp/wiki/Encryption);
+- [Compression](https://github.com/DevsDaddy/bitwarp/wiki/Compression);
+- [Debugging](https://github.com/DevsDaddy/bitwarp/wiki/Debugging);
+- [Utils and Helpers](https://github.com/DevsDaddy/bitwarp/wiki/Utils-and-Helpers)
 
 ---
 
