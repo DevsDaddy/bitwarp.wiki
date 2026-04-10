@@ -40,3 +40,8 @@
 
 ## Other Packets
 [WIP]
+
+---
+
+## Best practices
+[WIP]
