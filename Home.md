@@ -1,4 +1,4 @@
-## Welcome to BitWapr Documentation
+## Welcome to BitWarp Documentation
 
 ![BitWarp Networking - a modern approach for realtime applications](https://github.com/DevsDaddy/bitwarp/raw/develop/img/cover.png)
 
