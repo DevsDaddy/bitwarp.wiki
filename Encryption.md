@@ -1,6 +1,8 @@
 ## About Encryption
 [WIP]
 
+> Detailed [API Reference can be found here](https://github.com/DevsDaddy/bitwarp/wiki/API-Reference)
+
 ---
 
 ## Crypto Providers
