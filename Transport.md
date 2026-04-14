@@ -15,5 +15,10 @@
 
 ---
 
+## Class Reference
+[WIP]
+
+---
+
 ## Best practices
 [WIP]
