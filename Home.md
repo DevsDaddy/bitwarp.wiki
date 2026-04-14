@@ -33,7 +33,24 @@ In this section, you can find a complete description of the **[BitWarp networkin
 ---
 
 ## About BitWarp
-[WIP]
+Meet **BitWarp Networking**, a next-generation network library for Realtime applications written in TypeScript. The main criteria for developing this library are **high performance**, **security**, and **developer convenience**.
+
+> Ready-to-use architecture, powerful tools for network and peer management, and an extremely fast network protocol. Don't think about implementations - just create excellent Realtime applications!
+
+### ❓ Why BitWarp Networking?<br/>
+🔹 **Ready-to-use** solution for scalable **realtime applications**;
+🔹 **Modern API** and **powerful tools**;
+🔹 **Lightweight library** with minimal dependencies;<br/>
+🔹 **Powerful binary protocol** based on own **[binary buffer](https://github.com/DevsDaddy/flash-buffer)**, **[post-quantum encryption](http://github.com/devsDaddy/quarkdash/)** and **[compression](https://github.com/DevsDaddy/bweave)**;<br/>
+🔹 **Extremely** fast (great for realtime and IoT applications);<br/>
+🔹 **Production ready** with demos and tests;
+
+### 🌐 General Components
+- **Own transport protocol** – binary based, scalable with encryption and compression support;
+- **Post-quantum encryption** out-of-the-box, written on **TypeScript** and [fully open-source](http://github.com/devsDaddy/quarkdash/).
+- **Managing peers**, **room** (entities) separation, and **connection status**.
+- **Convenient serializers** and a **router** - no need to think about architecture. Just create apps!
+
 
 ---
 
