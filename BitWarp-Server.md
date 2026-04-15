@@ -32,6 +32,8 @@
 | ``TRANSPORT_RECONNECT`` | Automatic reconnection. For example: "true" |
 | ``TRANSPORT_RECONNECT_DELAY`` | Transport delay between reconnects in ms. For example: 5000 |
 | ``TRANSPORT_RECONNECT_ATTEMPTS`` | Transport maximum reconnection attempts before stop. |
+| ``RATE_LIMIT`` | Use rate limit for transport connections. For example: "true" |
+| ``RATE_LIMIT_MAX_CONNECTIONS`` | Number of maximal connections. For example: 10000 |
 
 ---
 
