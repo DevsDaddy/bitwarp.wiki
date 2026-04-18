@@ -34,6 +34,7 @@
 | ``TRANSPORT_RECONNECT_ATTEMPTS`` | Transport maximum reconnection attempts before stop. |
 | ``RATE_LIMIT`` | Use rate limit for transport connections. For example: "true" |
 | ``RATE_LIMIT_MAX_CONNECTIONS`` | Number of maximal connections. For example: 10000 |
+| ``ANALYZE_PACKETS`` | Enable packet analyzer. For example: "true" |
 
 ---
 
